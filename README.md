@@ -7,11 +7,8 @@
 </h1>
 
 <h3 align="left" style="letter-spacing: 4px;">
-  Data Scientist spécialisé en modélisation prédictive et analyse statistique avancée.
-  Expert en développement de modèles ML/DL incluant réseaux de neurones bayésiens,
-  NLP et prévisions de séries temporelles.
-  Passionné par la transformation de données complexes en insights stratégiques
-  générant une forte valeur ajoutée business.
+ Data Analyst spécialisé en analyse de données, visualisation et suivi de KPI. Expérience en exploitation de données multi-sources,
+modélisation statistique et conception de dashboards interactifs pour soutenir la prise de décision stratégique.
 </h3>
 
 
